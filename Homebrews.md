@@ -17,12 +17,13 @@ function getEntries(actor) {
 
 /** @type {Daily<ArcaneEvolutionGenerics>} */
 const daily = {
-    "key": "arcane-evolution",
-    "label": "Arcane Evolution",
-    "item": {
-        "uuid": "Compendium.pf2e.feats-srd.qxh4evekG28Gt1vj"
+    key: "arcane-evolution",
+    label: "Arcane Evolution",
+    item: {
+        uuid: "Compendium.pf2e.feats-srd.qxh4evekG28Gt1vj",
+        condition: ({actor}) => getEntries(actor).length >= 1
     },
-    "rows": [
+    rows: [
         {
             type: 'select',
             slug: 'entry',
@@ -44,7 +45,7 @@ const daily = {
             }
         }
     ],
-    "process": async ({ addItem, utils, fields, messages, actor }) => {
+    process: async ({ addItem, utils, fields, messages, actor }) => {
         const uuid = fields.spell.uuid
         const source = await utils.createSpellSource(uuid)
         const entryId = fields.entry?.value ?? getEntries(actor)[0].id
