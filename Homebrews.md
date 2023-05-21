@@ -10,6 +10,11 @@
  * @property {string} name
  */
 
+/** @returns {SpellcastingEntry[]} */
+function getEntries(actor) {
+    return actor.spellcasting.filter(entry => entry.isSpontaneous)
+}
+
 /** @type {Daily<ArcaneEvolutionGenerics>} */
 const daily = {
     "key": "arcane-evolution",
@@ -22,16 +27,8 @@ const daily = {
             type: 'select',
             slug: 'entry',
             label: 'Spellcasting Entry',
-            options: ({ actor }) => {
-                /** @type {SpellcastingEntry[]} */
-                const entries = actor.spellcasting
-                return entries
-                    .filter(entry => entry.isSpontaneous)
-                    .map(entry => ({ label: entry.name, value: entry.id }))
-            },
-            condition: ({ actor }) =>
-                actor.spellcasting.filter(entry => entry.isSpontaneous).length > 1
-
+            options: ({ actor }) => getEntries(actor).map(entry => ({ label: entry.name, value: entry.id })),
+            condition: ({ actor }) => getEntries(actor).length > 1
         },
         {
             type: 'drop',
@@ -47,10 +44,11 @@ const daily = {
             }
         }
     ],
-    "process": async ({ addItem, utils, fields, messages }) => {
+    "process": async ({ addItem, utils, fields, messages, actor }) => {
         const uuid = fields.spell.uuid
         const source = await utils.createSpellSource(uuid)
-        source.system.location.value = fields.entry.value
+        const entryId = fields.entry?.value ?? getEntries(actor)[0].id
+        source.system.location.value = entryId
         addItem(source)
         messages.addGroup('arcane-evolution', undefined, 'Made the Arcane Evolution selection')
         messages.add('arcane-evolution', { uuid, label: source.name })
