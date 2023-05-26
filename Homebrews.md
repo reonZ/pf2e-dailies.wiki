@@ -17,10 +17,10 @@ function getEntries(actor) {
 
 /** @type {Daily<ArcaneEvolutionGenerics>} */
 const daily = {
-    key: "arcane-evolution",
-    label: "Arcane Evolution",
+    key: 'arcane-evolution',
+    label: 'Arcane Evolution',
     item: {
-        uuid: "Compendium.pf2e.feats-srd.qxh4evekG28Gt1vj",
+        uuid: 'Compendium.pf2e.feats-srd.qxh4evekG28Gt1vj',
         condition: ({actor}) => getEntries(actor).length >= 1
     },
     rows: [
