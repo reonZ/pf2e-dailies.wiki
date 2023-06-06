@@ -63,6 +63,7 @@ return daily;
 # Apothecary's Garden
 
 The gift: https://raw.githubusercontent.com/reonZ/pf2e-dailies/master/homebrew/fvtt-Item-apothecary's-garden.json
+
 The medicinal herbs: https://raw.githubusercontent.com/reonZ/pf2e-dailies/master/homebrew/fvtt-Item-medicinal-herbs.json
 
 ```javascript
