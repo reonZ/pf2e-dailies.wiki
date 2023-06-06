@@ -67,7 +67,8 @@ The gift: https://raw.githubusercontent.com/reonZ/pf2e-dailies/master/homebrew/f
 The medicinal herbs: https://raw.githubusercontent.com/reonZ/pf2e-dailies/master/homebrew/fvtt-Item-medicinal-herbs.json
 
 ```javascript
-const GIFT_SOURCE_UUID = 'Item.xts4Z1GcLDPW3jNZ'
+// replace those with the UUIDs of your world's version of the items
+const GIFT_SOURCE_UUID = 'Item.xts4Z1GcLDPW3jNZ' 
 const HERBS_SOURCE_UUID = 'Item.UYtv2RMpDiifroFD'
 
 /** @type {Daily} */
