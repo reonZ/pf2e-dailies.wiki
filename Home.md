@@ -1,1 +1,1 @@
-Welcome to the pf2e-dailies wiki!
+Visit the [Homebrews](https://github.com/reonZ/pf2e-dailies/wiki/Homebrews) page !
