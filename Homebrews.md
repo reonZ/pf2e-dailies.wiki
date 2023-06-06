@@ -58,3 +58,58 @@ const daily = {
 
 return daily;
 ```
+
+
+# Apothecary's Garden
+
+```javascript
+const GIFT_SOURCE_UUID = 'Item.xts4Z1GcLDPW3jNZ'
+const HERBS_SOURCE_UUID = 'Item.UYtv2RMpDiifroFD'
+
+/** @type {Daily} */
+const daily = {
+    "key": "apothecarys-garden",
+    "label": "Apothecary's Garden",
+    "item": {
+        "uuid": GIFT_SOURCE_UUID
+    },
+    "rows": [
+        {
+            type: 'select',
+            slug: 'fake',
+            options: ({ actor }) => {
+                const nb = getNb(actor)
+                const nbStr = nb === 2 ? 'Two' : nb === 3 ? 'Three' : 'Four'
+                return [{
+                    value: 'fake',
+                    label: `${nbStr} medicinal herbs`
+                }]
+            }
+        }
+    ],
+    "process": async ({actor, addItem, messages}) => {
+        const nb = getNb(actor)
+        const nbDice = Math.max(Math.floor(actor.level / 2), 1)
+        const formula = `${nbDice}d8`
+        const source = (await fromUuid(HERBS_SOURCE_UUID))?.toObject()
+        if (!source) return
+        source.name += ` (${formula})`
+        source.system.consume.value = formula
+        source.system.quantity = nb
+        source.system.temporary = true
+        addItem(source)
+        messages.addGroup('apothecarys-garden', null, 'Did some gardening')
+        messages.add('apothecarys-garden', {uuid: HERBS_SOURCE_UUID, selected: `x ${nb}`})
+    }
+};
+
+/**
+* @param {CharacterPF2e} actor
+*/
+function getNb(actor) {
+    const level = actor.level
+    return level < 9 ? 2 : level < 17 ? 3 : 4
+}
+
+return daily;
+```
