@@ -149,7 +149,6 @@ const daily = {
         const actorId = fields.target.value
         const actor = game.actors.get(actorId)
         if (!actor) return
-
         
         messages.addGroup('root-magic', undefined, 'Has prepared a small pouch with bits of herbs and gives it to an ally')
         messages.add('root-magic', { uuid: effectUUID, selected: actor.name })
