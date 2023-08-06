@@ -130,29 +130,29 @@ const effectUUID = 'Compendium.pf2e.feat-effects.Item.jO7wMhnjT7yoAtQg'
 
 /** @type {Daily<RootMagicGenerics>} */
 const daily = {
-    "key": "root-magic",
-    "label": "Root Magic",
-    "item": {
-        "uuid": "Compendium.pf2e.feats-srd.Item.22P7IFyhrF7Fbw8B"
+    key: 'root-magic',
+    label: 'Root Magic',
+    item: {
+        uuid: 'Compendium.pf2e.feats-srd.Item.22P7IFyhrF7Fbw8B',
     },
-    "rows": [
+    rows: [
         {
             type: 'select',
             slug: 'target',
-            options: ({actor}) => {
+            options: ({ actor }) => {
                 const actors = game.actors.filter(a => a !== actor && a.hasPlayerOwner && a.isOfType('creature'))
-                return actors.map(a => ({value: a.id, label: a.name}))
-            }
-        }
+                return actors.map(a => ({ value: a.id, label: a.name }))
+            },
+        },
     ],
-    "process": ({fields, messages})=>{
+    process: ({ fields, messages }) => {
         const actorId = fields.target.value
         const actor = game.actors.get(actorId)
         if (!actor) return
         messages.addGroup('root-magic', undefined, 'Has prepared a small pouch with bits of herbs and gives it to an ally')
         messages.add('root-magic', { uuid: effectUUID, selected: actor.name })
-    }
-};
+    },
+}
 
-return daily;
+return daily
 ```
