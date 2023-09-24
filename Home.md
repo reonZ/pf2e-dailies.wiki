@@ -122,8 +122,8 @@ return daily;
 ```
 
 
-## Root Magic 
-### DEPRECATED - as of version 2.11.0, the feat is now supported directly in the module
+## Root Magic (DEPRECATED)
+**As of version 2.11.0, the feat is now supported directly in the module**
 ```js
 /** @typedef {['target', {}, '']} RootMagicGenerics */
 
