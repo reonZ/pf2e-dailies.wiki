@@ -61,3 +61,8 @@ The module comes bundled with built-in dailies, some dailies may slightly alter 
 
 -   [Root Magic](https://2e.aonprd.com/Feats.aspx?ID=2147)
 -   [Ceremonial Knife](https://2e.aonprd.com/Feats.aspx?ID=5001)
+
+
+## Consume a Ration
+
+You can choose consume a ration or not during daily preparations, the module will tell you how many total charges remain on the character (though only one instance of the item will be checked from the character's inventory)
