@@ -31,3 +31,9 @@ Those filters are also used to make sure that the dropped link points to the rig
 This field is purely informative and doesn't allow any kind of input/choice from the user, it will cycle rapidly the different outcome possible inside the field.
 
 During processing of the daily, one of the options will randomly be selected by the module (there is no need to try and click at the right time you cheat!).
+
+# Alert Field
+
+![](https://raw.githubusercontent.com/reonZ/pf2e-dailies/master/wiki/alert.webp)
+
+Not to be confused with an error, alert fields are used to notify the user that the preparation cannot proceed until action is taken, clicking on the red triangle will then offer a way to resolve the issue.
