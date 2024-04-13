@@ -10,7 +10,7 @@ game.modules.get("pf2e-dailies")?.api
  * returns true if the character can currently cast a spell of that rank
  * note that cantrips have heightened ranks and should be filtered before calling this function
  */
-canCastRank(actor: CharacterPF2e, rank: ZeroToFour): boolean
+canCastRank(actor: CharacterPF2e, rank: ZeroToTen): boolean
 ```
 
 ```js
