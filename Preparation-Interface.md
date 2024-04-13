@@ -8,7 +8,7 @@ The basic input field lets the user enter arbitrary text, like the name of a lor
 
 ![](https://raw.githubusercontent.com/reonZ/pf2e-dailies/master/wiki/select.webp)
 
-A dropdown with different options to pick from, if more than one select row offers the same set of options, any option chosen in one will be excluded from the others.
+A dropdown with different options to pick from, if more than one select row offers the same set of options, any option chosen in one could be excluded from the others.
 
 # Combo Field
 
