@@ -14,22 +14,22 @@ The module comes bundled with built-in dailies, some dailies may slightly alter 
 -   [Quick Study](https://2e.aonprd.com/Feats.aspx?ID=2003)
 -   [Thaumaturgy Tome](https://2e.aonprd.com/Implements.aspx?ID=7)
 
-Resistance related
+### Resistances
 
 -   [Elementalist Dedication](https://2e.aonprd.com/Feats.aspx?ID=2986)
 -   [Ganzi Heritage](https://2e.aonprd.com/Heritages.aspx?ID=129)
 
-Feat related
+### Feats
 
 -   [Combat Flexibility](https://2e.aonprd.com/Classes.aspx?ID=7)
     -   [Improved Flexibility](https://2e.aonprd.com/Classes.aspx?ID=7)
 -   [Metamagical Experimentation](https://2e.aonprd.com/ArcaneThesis.aspx?ID=2)
 
-Spell related
+### Spells
 
 -   [Trickster's Ace](https://2e.aonprd.com/Feats.aspx?ID=598)
 
-Scroll related
+### Scrolls
 
 -   [Basic Scroll Cache](https://2e.aonprd.com/Feats.aspx?ID=2054)
     -   [Expert Scroll Cache](https://2e.aonprd.com/Feats.aspx?ID=2056)
@@ -39,14 +39,14 @@ Scroll related
     -   [Grand Scroll Esoterica](https://2e.aonprd.com/Feats.aspx?ID=3730)
 -   [Scroll Savant](https://2e.aonprd.com/Feats.aspx?ID=652)
 
-Mind Smith Dedication
+### Mind Smith Dedication
 
 -   [Mind Smith](https://2e.aonprd.com/Archetypes.aspx?ID=194)
     -   [Malleable Mental Forge](https://2e.aonprd.com/Feats.aspx?ID=3868)
     -   [Runic Mind Smithing](https://2e.aonprd.com/Feats.aspx?ID=3870)
     -   [Advanced Runic Mind-Smithing](https://2e.aonprd.com/Feats.aspx?ID=3872)
 
-Divine Ally
+### Divine Ally
 
 -   [Blade Ally](https://2e.aonprd.com/Classes.aspx?ID=4)
     -   [The Tenets of Good](https://2e.aonprd.com/Tenets.aspx)
@@ -59,7 +59,7 @@ Divine Ally
     -   [Radiant Blade Master](https://2e.aonprd.com/Feats.aspx?ID=262)
     -   The system's `Effect: Blade Ally` isn't needed anymore
 
-Others
+### Others
 
 -   [Root Magic](https://2e.aonprd.com/Feats.aspx?ID=2147)
 -   Ceremonial Knife
