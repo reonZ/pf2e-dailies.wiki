@@ -36,4 +36,4 @@ During processing of the daily, one of the options will randomly be selected by 
 
 ![](https://raw.githubusercontent.com/reonZ/pf2e-dailies/master/wiki/alert.webp)
 
-Not to be confused with an error, alert fields are used to notify the user that the preparation cannot proceed until action is taken, clicking on the red triangle will then offer a way to resolve the issue.
+Not to be confused with an error, alert fields are used to notify the user that the preparation cannot proceed until action is taken, clicking on the red triangle will then offer a way to resolve the issue like creating the `Mind Weapon` needed to prepare the `Mind Smith` daily.
