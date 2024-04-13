@@ -7,7 +7,7 @@ The module comes bundled with built-in dailies, some dailies may slightly alter 
 
 ### Skills
 
--   [Ancestral Longevity](https://2e.aonprd.com/Feats.aspx?ID=12)
+-   [Ancestral Longevity](https://2e.aonprd.com/Feats.aspx?ID=4405)
 -   [Ageless Spirit](https://2e.aonprd.com/Feats.aspx?ID=2393)
 -   [Ancient Memories](https://2e.aonprd.com/Feats.aspx?ID=3944)
 -   [Flexible Studies](https://2e.aonprd.com/Feats.aspx?ID=1446)
@@ -23,7 +23,7 @@ The module comes bundled with built-in dailies, some dailies may slightly alter 
 
 -   [Combat Flexibility](https://2e.aonprd.com/Classes.aspx?ID=7)
     -   [Improved Flexibility](https://2e.aonprd.com/Classes.aspx?ID=7)
--   [Metamagical Experimentation](https://2e.aonprd.com/ArcaneThesis.aspx?ID=2)
+-   [Experimental Spellshaping](https://2e.aonprd.com/ArcaneThesis.aspx?ID=6)
 
 ### Spells
 
@@ -37,12 +37,14 @@ The module comes bundled with built-in dailies, some dailies may slightly alter 
 -   [Scroll Esoterica](https://2e.aonprd.com/Feats.aspx?ID=3713)
     -   [Elaborate Scroll Esoterica](https://2e.aonprd.com/Feats.aspx?ID=3720)
     -   [Grand Scroll Esoterica](https://2e.aonprd.com/Feats.aspx?ID=3730)
--   [Scroll Savant](https://2e.aonprd.com/Feats.aspx?ID=652)
+-   [Scroll Adept](https://2e.aonprd.com/Feats.aspx?ID=5040)
+
 
 ### Mind Smith Dedication
 
 -   [Mind Smith](https://2e.aonprd.com/Archetypes.aspx?ID=194)
     -   [Malleable Mental Forge](https://2e.aonprd.com/Feats.aspx?ID=3868)
+    - [Metallic Envisionment](https://2e.aonprd.com/Feats.aspx?ID=3871)
     -   [Runic Mind Smithing](https://2e.aonprd.com/Feats.aspx?ID=3870)
     -   [Advanced Runic Mind-Smithing](https://2e.aonprd.com/Feats.aspx?ID=3872)
 
@@ -51,10 +53,6 @@ The module comes bundled with built-in dailies, some dailies may slightly alter 
 -   [Blade Ally](https://2e.aonprd.com/Classes.aspx?ID=4)
     -   [The Tenets of Good](https://2e.aonprd.com/Tenets.aspx)
     -   [The Tenets of Evil](https://2e.aonprd.com/Tenets.aspx)
-    -   [Liberator](https://2e.aonprd.com/ClassSamples.aspx?ID=8)
-    -   [Paladin](https://2e.aonprd.com/Causes.aspx?ID=1)
-    -   [Antipaladin](https://2e.aonprd.com/Causes.aspx?ID=6)
-    -   [Tyrant](https://2e.aonprd.com/Causes.aspx?ID=4)
     -   [Radiant Blade Spirit](https://2e.aonprd.com/Feats.aspx?ID=240)
     -   [Radiant Blade Master](https://2e.aonprd.com/Feats.aspx?ID=262)
     -   The system's `Effect: Blade Ally` isn't needed anymore
@@ -62,4 +60,4 @@ The module comes bundled with built-in dailies, some dailies may slightly alter 
 ### Others
 
 -   [Root Magic](https://2e.aonprd.com/Feats.aspx?ID=2147)
--   Ceremonial Knife
+-   [Ceremonial Knife](https://2e.aonprd.com/Feats.aspx?ID=5001)
