@@ -1,1 +1,0 @@
-The module comes bundled with built-in dailies, some dailies may slightly alter parts that were done by the system on occasion but the consensus is "if it is handled by the system, don't reinvent the wheel", so nothing is done related to crafting or spell preparation as those are fully integrated already in the sheet.
