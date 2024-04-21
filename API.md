@@ -12,11 +12,16 @@ game.modules.get("pf2e-dailies")?.api
  */
 canCastRank(actor: CharacterPF2e, rank: ZeroToTen): boolean
 ```
-
 ```js
 /*
  * will set the charges value of the character's staff if any
  * if no value is provided, it will reset the charges to their max value
  */
 setStaffChargesValue(actor: CharacterPF2e, value?: number): void
+```
+```js
+/*
+ * Open the daily preparation window for the character if it can prep
+ */
+openDailiesInterface: (actor: CharacterPF2e) => Promise<void>;
 ```
