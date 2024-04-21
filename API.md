@@ -23,5 +23,5 @@ setStaffChargesValue(actor: CharacterPF2e, value?: number): void
 /*
  * Open the daily preparation window for the character if it can prep
  */
-openDailiesInterface: (actor: CharacterPF2e) => Promise<void>;
+openDailiesInterface(actor: CharacterPF2e): Promise<void>;
 ```
