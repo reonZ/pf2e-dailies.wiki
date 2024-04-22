@@ -19,3 +19,11 @@ The preparation interface is populated with different select, dropdown and input
 ![](https://raw.githubusercontent.com/reonZ/pf2e-dailies/master/wiki/chat-message.webp)
 
 Once the preparations have been made, a chat message will summarize everything that have changed on the character with links to the different feats/items that were related to the choices or created by the module.
+
+# Config Menu
+
+![](https://raw.githubusercontent.com/reonZ/pf2e-dailies/master/wiki/config.webp)
+
+A config menu is accessible by clicking the `Config` button in the preparation window header, this menu will list the dailies this character can prepare and let you disable the ones you don't want the module to handle during preparation time.
+
+It will also let you set the amount of familiar abilities this character should prepare, making it easy to handle specific familiars.
