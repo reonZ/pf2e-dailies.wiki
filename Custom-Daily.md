@@ -23,8 +23,7 @@ return {
      * An array of slug + uuid to identify which embedded items need to be 
      * retrieved from the character, the 'required' flag makes an item mandatory
      * for the functionment of the daily.
-     * An 'items' object parameter is forwarded in all the functions of the
-     * daily - Record<slug, ItemPF2e | undefined>.
+     * An 'items' object parameter is forwarded in all the functions of the daily.
      * NOTE: required if no 'condition' is provided.
      */
     items: [
@@ -55,7 +54,7 @@ return {
     },
     /**
      * REQUIRED
-     * This is where you define the different row that appears in the interface.
+     * This is where you define the different rows that appears in the interface.
      * It returns an array of 'DailyRow' of the different available types.
      * A 'rows' object parameter is forwarded to the 'process' function, its
      * content depends on the row type.
