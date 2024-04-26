@@ -57,7 +57,7 @@ return {
      * REQUIRED
      * This is where you define the different row that appears in the interface.
      * It returns an array of 'DailyRow' of the different available types.
-     * A 'rows' object parameter is forwarded in the 'process' function, its
+     * A 'rows' object parameter is forwarded to the 'process' function, its
      * content depends on the row type.
      * NOTE: 'select' and 'random' rows with an empty 'options' array will be
      * removed.
