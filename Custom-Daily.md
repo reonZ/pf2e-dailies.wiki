@@ -1,4 +1,4 @@
-You can create custom dailies for your world the same way the built-in dailies are made, it works the same way a foundry macro would, the code you enter in the text field of the `Register Custom Dailies` menu represents the inside of an asynchronous function that must return a `Daily` object.
+You can create custom dailies for your world the same way the built-in dailies are made, it works similar to a foundry macro, the code you enter in the text field of the `Register Custom Dailies` menu represents the inside of an asynchronous function that must return a `Daily` object.
 
 # Daily Object format
 
