@@ -100,7 +100,7 @@ return {
      * helpers in the 'process', since the module will automatically revert
      * anything it did when using those.
      * NOTE: to give some perspective, the only built-in daily that needs to use
-     * this is the 'familiar' one because it needs to remvoe the abilities on
+     * this is the 'familiar' one because it needs to remove the abilities on
      * the familiar actor.
      */
     rest: ({actor, removeItem}) => {
