@@ -36,8 +36,7 @@ return {
     ],
     /**
      * OPTIONAL
-     * Can be a string or async function that returns a string because 'item' 
-     * has the required flag.
+     * Can be a string or a function that returns a string.
      * NOTE: because the item was 'required', we are sure that it exists on the
      * actor and can access it without doing extra check.
      */
