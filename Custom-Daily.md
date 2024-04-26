@@ -21,7 +21,7 @@ return {
     /**
      * CONDITIONALLY REQUIRED
      * An array of slug + uuid to identify which embedded items need to be 
-     * retrieved from the character, the 'required' flag makesan item mandatory
+     * retrieved from the character, the 'required' flag makes an item mandatory
      * for the functionment of the daily.
      * An 'items' object parameter is forwarded in all the functions of the
      * daily - Record<slug, ItemPF2e | undefined>.
