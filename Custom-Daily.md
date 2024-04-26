@@ -139,3 +139,7 @@ This function creates a daily object to allow the character to gain a temporary 
 ## createScrollChainDaily
 
 This function creates a daily object to allow the character to create temporary spell scrolls based on a series of 3 feats and its level, this is used to create the `Scroll Esoterica` and `Basic Scroll Cache` dailies, you can find its source [here](https://github.com/reonZ/pf2e-dailies/blob/master/src/data/scrolls.ts#L8)
+
+# Typings
+
+If you want to use typescript to built your custom daily, the types can be found [here](https://github.com/reonZ/pf2e-dailies/blob/master/src/types.ts), paired with the function [createDaily](https://github.com/reonZ/pf2e-dailies/blob/master/src/daily.ts) here to infer everything.
