@@ -94,7 +94,7 @@ return {
      * OPTIONAL
      * Called during 'Rest for the Night' to cleanup things that the module 
      * can't handle itself.
-     * This function shouldn't be useful in most cases if you use the provided
+     * This function should rarely be needed if you use the provided
      * helpers in the 'process', since the module will automatically revert
      * anything it did when using those.
      * NOTE: to give some perspective, the only built-in daily that needs to use
