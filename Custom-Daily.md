@@ -140,7 +140,7 @@ This function creates a daily object to allow the character to create temporary 
 
 # Third Party Modules
 
-Modules can register their own custom dailies without having to add them to the world setting, there is not restriction as to when those dailies need to be registered, to do so you need to use
+Modules can register their own custom dailies without having to add them to the world setting, there is no restriction as to when those dailies need to be registered, to do so you need to use
 ```js
 game.modules.get("pf2e-dailies")?.api.registerCustomDailies(dailies: Daily[])
 ```
