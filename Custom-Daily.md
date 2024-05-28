@@ -149,4 +149,3 @@ Because custom dailies are normally just strings representing the inside of an a
 ```js
 game.modules.get("pf2e-dailies")?.api.utils
 ```
-You can look at the source code of the `utils` [here](https://github.com/reonZ/pf2e-dailies/blob/master/src/utils.ts#L22)
