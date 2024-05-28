@@ -137,3 +137,15 @@ This function creates a daily object to allow the character to gain a temporary 
 ## createScrollChainDaily
 
 This function creates a daily object to allow the character to create temporary spell scrolls based on a series of 3 feats and its level, this is used to create the `Scroll Esoterica` and `Basic Scroll Cache` dailies, you can find its source [here](https://github.com/reonZ/pf2e-dailies/blob/master/src/data/scrolls.ts#L8)
+
+# Third Party Modules
+
+Modules can register their own custom dailies without having to add them to the world setting, there is not restriction as to when those dailies need to be registered, to do so you need to use
+```js
+game.modules.get("pf2e-dailies")?.api.registerCustomDailies
+```
+
+Because custom daily function are normally just strings representing the inside of an asynchronous function, they can have parameters injected in their context, the most useful being `utils` which is used in almost all stages of a daily; The dailies registered with `registerCustomDailies` being actual daily objects, they cannot enjoy the same convenient aspect and to access `utils` need to look for it in the API
+```js
+game.modules.get("pf2e-dailies")?.api.util
+```
