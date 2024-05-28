@@ -145,7 +145,7 @@ Modules can register their own custom dailies without having to add them to the 
 game.modules.get("pf2e-dailies")?.api.registerCustomDailies(dailies: Daily[])
 ```
 
-Because custom dailies are normally just strings representing the inside of an asynchronous function, they can have parameters injected in their context, the most useful being `utils` which is used in almost all stages of a daily; The dailies registered with `registerCustomDailies` being actual daily objects, they cannot enjoy that same convenient aspect and need to look for it in the API
+Because custom dailies are normally just strings representing the inside of an asynchronous function, they can have parameters injected in their context, the most useful being `utils` which is used in almost all stages of a daily; The dailies registered with `registerCustomDailies` being actual daily objects, they cannot enjoy that same convenience and need to look for it in the API
 ```js
 game.modules.get("pf2e-dailies")?.api.utils
 ```
