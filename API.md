@@ -14,6 +14,12 @@ canCastRank(actor: CharacterPF2e, rank: ZeroToTen): boolean
 ```
 ```js
 /*
+ * returns the physical staff item from the character's inventory
+ */
+getStaffItem(actor: CharacterPF2e): PhysicalItemPF2e<CharacterPF2e> | null
+```
+```js
+/*
  * will set the charges value of the character's staff if any
  * if no value is provided, it will reset the charges to their max value
  */
@@ -29,7 +35,7 @@ openDailiesInterface(actor: CharacterPF2e): Promise<void>;
 /*
  * Register custom dailies without adding them to the world setting
  */
-registerCustomDailies: (dailies: Daily[]) => void
+registerCustomDailies(dailies: Daily[]): void
 ```
 ```js
 /*
