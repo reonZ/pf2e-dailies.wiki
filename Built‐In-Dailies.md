@@ -67,7 +67,7 @@ The module comes bundled with built-in dailies, some dailies may slightly alter 
 
 # Consume a Ration
 
-You can choose consume a ration or not during daily preparations, the module will tell you how many total charges remain on the character (though only one instance of the item will be checked from the character's inventory)
+You can choose to consume a ration or not during daily preparations, the module will tell you how many total charges remain on the character (though only one instance of the item will be checked from the character's inventory)
 
 # Familiar Abilities
 
@@ -83,4 +83,4 @@ The module handles staff preparation, if a character can cast spells and has at 
 
 If no `prepared` spell is expended during preparation, they will then be offered the option to consume `spontaneous` slots when casting a staff spell from any `spontaneous` spellcasting entry available, they will be asked to select which slot rank they want to expend for it.
 
-Note: The staff needs to be currently equipped to cast a spell from it, if not, an extra button will show up in the header of the spellcasting entry allowing you to `Draw`, `Retrieve` or `Pick Up` the staff, if in combat, a chat message will be created indication that the related action was used.
+Note: The staff needs to be currently equipped to cast a spell from it, if not, an extra button will show up in the header of the spellcasting entry allowing you to `Draw`, `Retrieve` or `Pick Up` the staff, if in combat, a chat message will be created indicating that the related action was used.
