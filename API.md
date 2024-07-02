@@ -33,6 +33,12 @@ canPrepareDailies(actor: CharacterPF2e): Promise<void>;
 ```
 ```js
 /*
+ * Retrieve the daily preparation summary or a generic message if none could be found
+ */
+getDailiesSummary(actor: ActorPF2e): string;
+```
+```js
+/*
  * Open the daily preparation window for the character if it can prep
  */
 openDailiesInterface(actor: CharacterPF2e): Promise<void>;
