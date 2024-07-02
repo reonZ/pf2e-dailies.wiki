@@ -27,6 +27,12 @@ setStaffChargesValue(actor: CharacterPF2e, value?: number): void
 ```
 ```js
 /*
+ * Can this actor make daily preparations
+ */
+canPrepareDailies(actor: CharacterPF2e): Promise<void>;
+```
+```js
+/*
  * Open the daily preparation window for the character if it can prep
  */
 openDailiesInterface(actor: CharacterPF2e): Promise<void>;
