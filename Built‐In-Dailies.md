@@ -41,12 +41,11 @@ The module comes bundled with built-in dailies, some dailies may slightly alter 
     -   [Grand Scroll Esoterica](https://2e.aonprd.com/Feats.aspx?ID=3730)
 -   [Scroll Adept](https://2e.aonprd.com/Feats.aspx?ID=5040)
 
-
 ### Mind Smith Dedication
 
 -   [Mind Smith](https://2e.aonprd.com/Archetypes.aspx?ID=194)
     -   [Malleable Mental Forge](https://2e.aonprd.com/Feats.aspx?ID=3868)
-    - [Metallic Envisionment](https://2e.aonprd.com/Feats.aspx?ID=3871)
+    -   [Metallic Envisionment](https://2e.aonprd.com/Feats.aspx?ID=3871)
     -   [Runic Mind Smithing](https://2e.aonprd.com/Feats.aspx?ID=3870)
     -   [Advanced Runic Mind-Smithing](https://2e.aonprd.com/Feats.aspx?ID=3872)
 
@@ -64,7 +63,6 @@ The module comes bundled with built-in dailies, some dailies may slightly alter 
 -   [Root Magic](https://2e.aonprd.com/Feats.aspx?ID=2147)
 -   [Ceremonial Knife](https://2e.aonprd.com/Feats.aspx?ID=5001)
 
-
 # Consume a Ration
 
 You can choose to consume a ration or not during daily preparations, the module will tell you how many total charges remain on the character (though only one instance of the item will be checked from the character's inventory)
@@ -79,7 +77,7 @@ Staff spellcasting entries can be found in the `Activations` tab of the characte
 
 The module handles staff preparation, if a character can cast spells and has at least one staff in their inventory, they will be able to prepare it during daily preparations, they will also be able to expend a `prepared` spell from another spellcasting entry if available (including specifics from [Staff Nexus](https://2e.aonprd.com/ArcaneThesis.aspx?ID=10)) which will add extra charges for the day.
 
-![](https://raw.githubusercontent.com/reonZ/pf2e-dailies/master/wiki/spontaneous.webp)
+![](./images/spontaneous.webp)
 
 If no `prepared` spell is expended during preparation, they will then be offered the option to consume `spontaneous` slots when casting a staff spell from any `spontaneous` spellcasting entry available, they will be asked to select which slot rank they want to expend for it.
 
