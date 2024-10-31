@@ -71,6 +71,8 @@ You can choose to consume a ration or not during daily preparations, the module 
 
 Characters with an associated familiar will be asked to select its abilities during daily preparations, the module add temporary abilities to the familiar and will remove then during `Rest for the Night` but will not touch any other ability on the familiar, allowing extra customization if necessary.
 
+NOTE: You can change the number of familiar abilities that are expected to be selected if you want to customize your familiar with permanent abilities.
+
 # Prepare a Staff
 
 Staff spellcasting entries can be found in the `Activations` tab of the character sheet.
@@ -82,3 +84,12 @@ The module handles staff preparation, if a character can cast spells and has at 
 If no `prepared` spell is expended during preparation, they will then be offered the option to consume `spontaneous` slots when casting a staff spell from any `spontaneous` spellcasting entry available, they will be asked to select which slot rank they want to expend for it.
 
 Note: The staff needs to be currently equipped to cast a spell from it, if not, an extra button will show up in the header of the spellcasting entry allowing you to `Draw`, `Retrieve` or `Pick Up` the staff, if in combat, a chat message will be created indicating that the related action was used.
+
+# Apparition Attunement (Animist)
+
+Select the apparition feats for the animist for the day (2~4 based on the character's level) ; It will automatically generate the focus and spontaneous spellcasting entries, populate them with their spells and setup the slots for each rank.
+
+-   The `Heal` & `Harm` spells are added if you have the `Embodiment of the Balance` class feat
+-   The `Avatar` spell is added if you have the `Supreme Incarnation` class feature
+
+NOTE: Because of the sheer amount of entries it would generate at higher level (200+ at lv 18), i have decided not to set the spells as `signature` spells beside the `Heal` & `Harm` spells for convenience.

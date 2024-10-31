@@ -26,4 +26,4 @@ Once the preparations have been made, a chat message will summarize everything t
 
 A config menu is accessible by clicking the `Config` button in the preparation window header, this menu will list the dailies this character can prepare and let you disable the ones you don't want the module to handle during preparation time.
 
-It will also let you set the amount of familiar abilities this character should prepare, making it easy to handle specific familiars.
+It will also let you set the amount of familiar abilities this character should prepare, making it easy to handle specific familiars and disable the showing of lores/spells summary for the animist daily.
