@@ -1,8 +1,10 @@
 # World Settings
 
-## Familiar Abilities
+## Homebrew Settings
 
-Used to add custom familiar abilities on top of the system's, simply provide a list of ability UUIDs separated by commas.
+![](./images/homebrew.webp)
+
+Some dailies will allow you to add your own custom entries, in this menu, you can add entire compendium packs or single items related to the daily.
 
 ## Party Members Only
 

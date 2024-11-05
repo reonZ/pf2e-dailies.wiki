@@ -8,7 +8,7 @@ Some comments on the daily object
 return {
     /**
      * REQUIRED
-     * The unique key for your custom daily, those are isolated from the 
+     * The unique key for your custom daily, those are isolated from the
      * built-in daily keys.
      */
     key: "my-custom-daily",
@@ -20,7 +20,7 @@ return {
     condition: (actor) => true,
     /**
      * CONDITIONALLY REQUIRED
-     * An array of slug + uuid to identify which embedded items need to be 
+     * An array of slug + uuid to identify which embedded items need to be
      * retrieved from the character, the 'required' flag makes an item mandatory
      * for the functionment of the daily.
      * An 'items' object parameter is forwarded in all the functions of the daily.
@@ -42,15 +42,15 @@ return {
     label: (actor, items) => items.item.name,
     /**
      * OPTIONAL
-     * Called in the first stage of the daily and returns an object of arbitrary 
+     * Called in the first stage of the daily and returns an object of arbitrary
      * data that will be forwarded to the 'rows' and 'process' functions
      * as 'custom' argument.
      * This is useful if want to avoid recomputing the same data twice.
      */
     prepare: (actor, items) => {
         return {
-            uselessVariable: "plop"
-        }
+            uselessVariable: "plop",
+        };
     },
     /**
      * REQUIRED
@@ -61,14 +61,14 @@ return {
      * NOTE: 'select' and 'random' rows with an empty 'options' array will be
      * removed.
      * NOTE: if only one row is provided, it will appear at the top of the daily
-     * interface with the other single row dailies and its label will be the 
+     * interface with the other single row dailies and its label will be the
      * daily label instead of the row label.
      */
     rows: (actor, items, custom) => {
         const options = [
-            {value: "no", label: ""},
-            {value: "yes", label: items.item.name}
-        ]
+            { value: "no", label: "" },
+            { value: "yes", label: items.item.name },
+        ];
 
         return [
             {
@@ -76,23 +76,21 @@ return {
                 slug: "selection",
                 label: custom.uselessVariable,
                 options: options,
-            }
+            },
         ];
     },
     /**
      * REQUIRED
-     * This is the part that actually modify the character, helper functions are 
+     * This is the part that actually modify the character, helper functions are
      * provided to both avoid making dozens of updates on the character and
      * to let the module handle redundant and important mechanics of the daily,
-     * these paired with the 'utils' functions should cover most of what a 
+     * these paired with the 'utils' functions should cover most of what a
      * custom daily needs.
      */
-    process: ({ actor, rows, messages, addItem }) => {
-
-    },
+    process: ({ actor, rows, messages, addItem }) => {},
     /**
      * OPTIONAL
-     * Called during 'Rest for the Night' to cleanup things that the module 
+     * Called during 'Rest for the Night' to cleanup things that the module
      * can't handle itself.
      * This function should rarely be needed if you use the provided
      * helpers in the 'process', since the module will automatically revert
@@ -101,12 +99,12 @@ return {
      * this is the 'familiar' one because it needs to remove the abilities on
      * the familiar actor.
      */
-    rest: ({actor, removeItem}) => {
-
-    }
-}
+    rest: ({ actor, removeItem }) => {},
+};
 ```
-NOTE: all the functions in the daily can be asynchronous.
+
+> [!NOTE]
+> All the functions in the daily can be asynchronous.
 
 # Custom Daily context
 
@@ -141,11 +139,13 @@ This function creates a daily object to allow the character to create temporary 
 # Third Party Modules
 
 Modules can register their own custom dailies without having to add them to the world setting, dailies need to be registered after the `init` hook, to do so you need to use
+
 ```js
 game.modules.get("pf2e-dailies")?.api.registerCustomDailies(dailies: Daily[])
 ```
 
 Because custom dailies are normally just strings representing the inside of an asynchronous function, they can have parameters injected in their context, the most useful being `utils` which is used in almost all stages of a daily; The dailies registered with `registerCustomDailies` being actual daily objects, they cannot enjoy that same convenience and need to look for it in the API
+
 ```js
-game.modules.get("pf2e-dailies")?.api.utils
+game.modules.get("pf2e-dailies")?.api.utils;
 ```
