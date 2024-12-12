@@ -100,6 +100,39 @@ return {
      * the familiar actor.
      */
     rest: ({ actor, removeItem }) => {},
+    /**
+     * OPTIONAL
+     * Use to register daily specifig configs.
+     * Those will appear in the `Config` menu of the daily preparation interface.
+     * Returns an array of input related configs
+     */
+    config: (actor) => {
+        return [
+            {
+                type: "checkbox",
+                /**
+                 * input element name attribute
+                 */
+                name: "my-config",
+                /**
+                 * OPTIONAL
+                 */
+                value: true,
+                label: "My Module Config",
+            },
+        ];
+    },
+    /**
+     * OPTIONAL
+     * Called during the daily preparation process right after all the items
+     * from all the dailies were added to the character and before the items update/delete happen.
+     * You can use the same helpers than in the `process` function except the ones that add items
+     * or rules to the character.
+     */
+    afterItemAdded: ({ addedItems, setExtraFlags }) => {
+        const myFlag = addedItems.filter((item) => item.id);
+        setExtraFlags({ myFlag });
+    },
 };
 ```
 
