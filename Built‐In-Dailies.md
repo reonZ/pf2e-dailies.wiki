@@ -85,6 +85,9 @@ The module handles staff preparation, if a character can cast spells and has at 
 
 If no `prepared` spell is expended during preparation, they will then be offered the option to consume `spontaneous` slots when casting a staff spell from any `spontaneous` spellcasting entry available, they will be asked to select which slot rank they want to expend for it.
 
+> [!IMPORTANT]
+> A character needs to have a prepared or spontaneous spellcasting entry for the module to count it as a spellcaster.
+
 > [!NOTE]
 > The staff needs to be currently equipped to cast a spell from it, if not, an extra button will show up in the header of the spellcasting entry allowing you to `Draw`, `Retrieve` or `Pick Up` the staff, if in combat, a chat message will be created indicating that the related action was used.
 
