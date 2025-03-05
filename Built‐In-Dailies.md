@@ -70,7 +70,7 @@ You can choose to consume a ration or not during daily preparations, the module 
 
 # Familiar Abilities
 
-Characters with an associated familiar will be asked to select its abilities during daily preparations, the module add temporary abilities to the familiar and will remove then during `Rest for the Night` but will not touch any other ability on the familiar, allowing extra customization if necessary.
+Characters with an associated familiar will be asked to select its abilities during daily preparations, the module add temporary abilities to the familiar and will remove them during `Rest for the Night` but will not touch any other ability on the familiar, allowing extra customization if necessary.
 
 > [!NOTE]
 > You can change the number of familiar abilities that are expected to be selected if you want to customize your familiar with permanent abilities.
