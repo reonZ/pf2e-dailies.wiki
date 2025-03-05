@@ -75,6 +75,9 @@ Characters with an associated familiar will be asked to select its abilities dur
 > [!NOTE]
 > You can change the number of familiar abilities that are expected to be selected if you want to customize your familiar with permanent abilities.
 
+> [!NOTE]
+> Familiar abilities are added one at a time in the order seen in the interface window, so you can select an ability such as `Flier` first and `Fast Movement (Fly)` second to trigger the later `ChoiseSet` rule element.
+
 # Prepare a Staff
 
 Staff spellcasting entries can be found in the `Activations` tab of the character sheet.
