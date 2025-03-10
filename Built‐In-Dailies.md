@@ -82,7 +82,7 @@ Characters with an associated familiar will be asked to select its abilities dur
 
 Staff spellcasting entries can be found in the `Activations` tab of the character sheet.
 
-The module handles staff preparation, if a character can cast spells and has at least one staff in their inventory, they will be able to prepare it during daily preparations, they will also be able to expend a `prepared` spell from another spellcasting entry if available (including specifics from [Staff Nexus](https://2e.aonprd.com/ArcaneThesis.aspx?ID=10)) which will add extra charges for the day.
+The module handles staff preparation, if a character can cast spells and has at least one staff in their inventory, they will be able to prepare it during daily preparations, they will also be able to expend a `prepared` spell from another spellcasting entry if available (including specifics from [Staff Nexus](https://2e.aonprd.com/ArcaneThesis.aspx?ID=10) & [Runelord](https://2e.aonprd.com/Archetypes.aspx?ID=103)) which will add extra charges for the day.
 
 ![](./images/spontaneous.webp)
 
@@ -103,3 +103,6 @@ Select the apparition feats for the animist for the day (2~4 based on the charac
 
 > [!NOTE]
 > Because of the sheer amount of entries it would generate at higher level (200+ at lv 18), i have decided not to set the spells as `signature` spells beside the `Heal` & `Harm` spells for convenience.
+
+> [!NOTE]
+> The module will also add the apparitions lores.
