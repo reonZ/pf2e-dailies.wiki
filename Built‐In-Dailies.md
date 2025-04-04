@@ -94,6 +94,9 @@ If no `prepared` spell is expended during preparation, they will then be offered
 > [!NOTE]
 > The staff needs to be currently equipped to cast a spell from it, if not, an extra button will show up in the header of the spellcasting entry allowing you to `Draw`, `Retrieve` or `Pick Up` the staff, if in combat, a chat message will be created indicating that the related action was used.
 
+> [!NOTE]
+> NPC actors have a way to generate spellcasting entries for staves using the `Generate Spellcasting Entry` button that can be found on staves & codas in their inventory.
+
 # Apparition Attunement (Animist)
 
 Select the apparition feats for the animist for the day (2~4 based on the character's level) ; It will automatically generate the focus and spontaneous spellcasting entries, populate them with their spells and setup the slots for each rank.
