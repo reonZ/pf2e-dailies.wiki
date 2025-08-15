@@ -104,8 +104,18 @@ Select the apparition feats for the animist for the day (2~4 based on the charac
 -   The `Heal` & `Harm` spells are added if you have the `Embodiment of the Balance` class feat
 -   The `Avatar` spell is added if you have the `Supreme Incarnation` class feature
 
-> [!NOTE]
-> Because of the sheer amount of entries it would generate at higher level (200+ at lv 18), i have decided not to set the spells as `signature` spells beside the `Heal` & `Harm` spells for convenience.
+> [!TIP]
+> You can "retrain" your primary apparition vessel spells using the `Exchange Primary Vessel` button added by the module.
+
+> [!TIP]
+> The daily has extra configs allowing you to not automatically set all spells as `signature` or not display the long list in the summary daily message.
 
 > [!NOTE]
 > The module will also add the apparitions lores.
+
+# Commander Tactics
+
+Select which of your tactics to prepare for the day, the non-selected tactics will show as disabled in the character sheet.
+
+> [!TIP]
+> You can "retrain" your prepared tactics using the `Exchange Tactic` button added by the module.
