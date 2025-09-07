@@ -102,7 +102,7 @@ return {
     rest: ({ actor, removeItem }) => {},
     /**
      * OPTIONAL
-     * Use to register daily specifig configs.
+     * Use to register daily specific configs.
      * Those will appear in the `Config` menu of the daily preparation interface.
      * Returns an array of input related configs
      */

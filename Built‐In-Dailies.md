@@ -1,5 +1,8 @@
 The module comes bundled with built-in dailies, some dailies may slightly alter parts that were done by the system on occasion but the consensus is "if it is handled by the system, don't reinvent the wheel", so nothing is done related to crafting or spell preparation as those are fully integrated already in the sheet.
 
+> [!WARNING]
+> Some system `Rule Element` conflict with the automation of the module, whenever a daily is prepared, any such RE will be removed from the item and not put back. Because of that, if you end up not using the module (or the particular daily) anymore, you are gonna need to replace the item in the sheet. The affected dailies will be flagged with a ☢️.
+
 # Character Dailies
 
 ### Languages
@@ -9,18 +12,18 @@ The module comes bundled with built-in dailies, some dailies may slightly alter 
 
 ### Skills
 
--   [Ancestral Longevity](https://2e.aonprd.com/Feats.aspx?ID=4405)
--   [Ageless Spirit](https://2e.aonprd.com/Feats.aspx?ID=2393)
--   [Ancient Memories](https://2e.aonprd.com/Feats.aspx?ID=3944)
--   [Flexible Studies](https://2e.aonprd.com/Feats.aspx?ID=1446)
+-   [Ancestral Longevity](https://2e.aonprd.com/Feats.aspx?ID=4405) ☢️
+-   [Ageless Spirit](https://2e.aonprd.com/Feats.aspx?ID=2393) ☢️
+-   [Ancient Memories](https://2e.aonprd.com/Feats.aspx?ID=3944) ☢️
+-   [Flexible Studies](https://2e.aonprd.com/Feats.aspx?ID=1446) ☢️
 -   [Quick Study](https://2e.aonprd.com/Feats.aspx?ID=2003)
--   [Thaumaturgy Tome](https://2e.aonprd.com/Implements.aspx?ID=7)
+-   [Thaumaturgy Tome](https://2e.aonprd.com/Implements.aspx?ID=7) ☢️
 
 ### Resistances
 
 -   [Elementalist Dedication](https://2e.aonprd.com/Feats.aspx?ID=2986)
 -   [Ganzi Heritage](https://2e.aonprd.com/Heritages.aspx?ID=129)
--   `Proteankin` from the `Nephilim` heritage feat
+-   [Proteankin](https://2e.aonprd.com/Feats.aspx?ID=7198)
 
 ### Feats
 
