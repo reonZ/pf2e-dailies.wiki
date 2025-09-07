@@ -76,10 +76,10 @@ You can choose to consume a ration or not during daily preparations, the module 
 Characters with an associated familiar will be asked to select its abilities during daily preparations, the module add temporary abilities to the familiar and will remove them during `Rest for the Night` but will not touch any other ability on the familiar, allowing extra customization if necessary.
 
 > [!NOTE]
-> You can change the number of familiar abilities that are expected to be selected if you want to customize your familiar with permanent abilities.
-
-> [!NOTE]
 > Familiar abilities are added one at a time in the order seen in the interface window, so you can select an ability such as `Flier` first and `Fast Movement (Fly)` second to trigger the later `ChoiseSet` rule element.
+
+> [!TIP]
+> You can change the number of familiar abilities that are expected to be selected if you want to customize your familiar with permanent abilities.
 
 # Prepare a Staff
 
@@ -97,7 +97,7 @@ If no `prepared` spell is expended during preparation, they will then be offered
 > [!NOTE]
 > The staff needs to be currently equipped to cast a spell from it, if not, an extra button will show up in the header of the spellcasting entry allowing you to `Draw`, `Retrieve` or `Pick Up` the staff, if in combat, a chat message will be created indicating that the related action was used.
 
-> [!NOTE]
+> [!TIP]
 > NPC actors have a way to generate spellcasting entries for staves using the `Generate Spellcasting Entry` button that can be found on staves & codas in their inventory.
 
 # Apparition Attunement (Animist)
