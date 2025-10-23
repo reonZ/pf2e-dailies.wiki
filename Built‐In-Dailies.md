@@ -45,6 +45,15 @@ The module comes bundled with built-in dailies, some dailies may slightly alter 
     -   [Grand Scroll Esoterica](https://2e.aonprd.com/Feats.aspx?ID=3730)
 -   [Scroll Adept](https://2e.aonprd.com/Feats.aspx?ID=5040)
 
+### Divine Ally
+
+-   [Blessed Armament](https://2e.aonprd.com/Classes.aspx?ID=4)
+    -   [The Tenets of Good](https://2e.aonprd.com/Tenets.aspx)
+    -   [The Tenets of Evil](https://2e.aonprd.com/Tenets.aspx)
+    -   [Radiant Blade Spirit](https://2e.aonprd.com/Feats.aspx?ID=240)
+    -   [Radiant Blade Master](https://2e.aonprd.com/Feats.aspx?ID=262)
+    -   The system's `Effect: Blessed Armament` isn't needed anymore
+
 ### Mind Smith Dedication
 
 -   [Mind Smith](https://2e.aonprd.com/Archetypes.aspx?ID=194)
@@ -53,14 +62,14 @@ The module comes bundled with built-in dailies, some dailies may slightly alter 
     -   [Runic Mind Smithing](https://2e.aonprd.com/Feats.aspx?ID=3870)
     -   [Advanced Runic Mind-Smithing](https://2e.aonprd.com/Feats.aspx?ID=3872)
 
-### Divine Ally
+### Warshard Warrior Dedication
 
--   [Blade Ally](https://2e.aonprd.com/Classes.aspx?ID=4)
-    -   [The Tenets of Good](https://2e.aonprd.com/Tenets.aspx)
-    -   [The Tenets of Evil](https://2e.aonprd.com/Tenets.aspx)
-    -   [Radiant Blade Spirit](https://2e.aonprd.com/Feats.aspx?ID=240)
-    -   [Radiant Blade Master](https://2e.aonprd.com/Feats.aspx?ID=262)
-    -   The system's `Effect: Blade Ally` isn't needed anymore
+-   `Warshard Weapon` selection
+-   `Warshard Rune` selection
+
+### Retraining
+
+-   [Wandering Feats](https://2e.aonprd.com/Traits.aspx?ID=843)
 
 ### Others
 
