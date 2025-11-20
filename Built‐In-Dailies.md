@@ -119,6 +119,9 @@ Select the apparition feats for the animist for the day (2~4 based on the charac
 
 -   The `Heal` & `Harm` spells are added if you have the `Embodiment of the Balance` class feat
 -   The `Avatar` spell is added if you have the `Supreme Incarnation` class feature
+-   The `Animal Form` spell is added if you have the `Walk the Wilds` class feat
+-   The `Aerial Form` spell is added if you have the `Wind Seeker` class feat
+-   The `Monstrous Form` spell is added if you have the `Monstrous Inclinations` class feat
 
 > [!TIP]
 > You can "retrain" your primary apparition vessel spells using the `Exchange Primary Vessel` button added by the module.
