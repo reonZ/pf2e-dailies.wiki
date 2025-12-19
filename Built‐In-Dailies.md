@@ -64,8 +64,9 @@ The module comes bundled with built-in dailies, some dailies may slightly alter 
 
 ### Warshard Warrior Dedication
 
--   `Warshard Weapon` selection
--   `Warshard Rune` selection
+-   `Warshard Weapon`
+-   `Warshard Rune`
+-   `Transmute Weapon`
 
 ### Retraining
 
