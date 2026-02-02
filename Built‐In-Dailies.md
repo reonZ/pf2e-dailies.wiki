@@ -7,79 +7,81 @@ The module comes bundled with built-in dailies, some dailies may slightly alter 
 
 ### Languages
 
--   [Ancestral Linguistics](https://2e.aonprd.com/Feats.aspx?ID=1407)
--   [Bort's Blessing](https://2e.aonprd.com/Equipment.aspx?ID=476)
+- [Ancestral Linguistics](https://2e.aonprd.com/Feats.aspx?ID=1407)
+- [Bort's Blessing](https://2e.aonprd.com/Equipment.aspx?ID=476)
 
 ### Skills
 
--   [Ancestral Longevity](https://2e.aonprd.com/Feats.aspx?ID=4405) ☢️
--   [Ageless Spirit](https://2e.aonprd.com/Feats.aspx?ID=2393) ☢️
--   [Ancient Memories](https://2e.aonprd.com/Feats.aspx?ID=3944) ☢️
--   [Flexible Studies](https://2e.aonprd.com/Feats.aspx?ID=1446) ☢️
--   [Quick Study](https://2e.aonprd.com/Feats.aspx?ID=2003)
--   [Thaumaturgy Tome](https://2e.aonprd.com/Implements.aspx?ID=7) ☢️
+- [Ancestral Longevity](https://2e.aonprd.com/Feats.aspx?ID=4405) ☢️
+- [Ageless Spirit](https://2e.aonprd.com/Feats.aspx?ID=2393) ☢️
+- [Ancient Memories](https://2e.aonprd.com/Feats.aspx?ID=3944) ☢️
+- [Flexible Studies](https://2e.aonprd.com/Feats.aspx?ID=1446) ☢️
+- [Quick Study](https://2e.aonprd.com/Feats.aspx?ID=2003)
+- [Thaumaturgy Tome](https://2e.aonprd.com/Implements.aspx?ID=7) ☢️
 
 ### Resistances
 
--   [Elementalist Dedication](https://2e.aonprd.com/Feats.aspx?ID=2986)
--   [Ganzi Heritage](https://2e.aonprd.com/Heritages.aspx?ID=129)
--   [Proteankin](https://2e.aonprd.com/Feats.aspx?ID=7198)
+- [Elementalist Dedication](https://2e.aonprd.com/Feats.aspx?ID=2986)
+- [Ganzi Heritage](https://2e.aonprd.com/Heritages.aspx?ID=129)
+- [Proteankin](https://2e.aonprd.com/Feats.aspx?ID=7198)
 
 ### Feats
 
--   [Combat Flexibility](https://2e.aonprd.com/Classes.aspx?ID=7)
-    -   [Improved Flexibility](https://2e.aonprd.com/Classes.aspx?ID=7)
--   [Experimental Spellshaping](https://2e.aonprd.com/ArcaneThesis.aspx?ID=6)
+- [Adaptive Talent](https://2e.aonsrd.com/classes/1-envoy)
+  - [Endlessly Adaptive](https://2e.aonsrd.com/feats/481-endlessly-adaptive)
+- [Combat Flexibility](https://2e.aonprd.com/Classes.aspx?ID=7)
+  - [Improved Flexibility](https://2e.aonprd.com/Classes.aspx?ID=7)
+- [Experimental Spellshaping](https://2e.aonprd.com/ArcaneThesis.aspx?ID=6)
 
 ### Spells
 
--   [Trickster's Ace](https://2e.aonprd.com/Feats.aspx?ID=598)
+- [Trickster's Ace](https://2e.aonprd.com/Feats.aspx?ID=598)
 
 ### Scrolls
 
--   [Basic Scroll Cache](https://2e.aonprd.com/Feats.aspx?ID=2054)
-    -   [Expert Scroll Cache](https://2e.aonprd.com/Feats.aspx?ID=2056)
-    -   [Master Scroll Cache](https://2e.aonprd.com/Feats.aspx?ID=2057)
--   [Scroll Esoterica](https://2e.aonprd.com/Feats.aspx?ID=3713)
-    -   [Elaborate Scroll Esoterica](https://2e.aonprd.com/Feats.aspx?ID=3720)
-    -   [Grand Scroll Esoterica](https://2e.aonprd.com/Feats.aspx?ID=3730)
--   [Scroll Adept](https://2e.aonprd.com/Feats.aspx?ID=5040)
+- [Basic Scroll Cache](https://2e.aonprd.com/Feats.aspx?ID=2054)
+  - [Expert Scroll Cache](https://2e.aonprd.com/Feats.aspx?ID=2056)
+  - [Master Scroll Cache](https://2e.aonprd.com/Feats.aspx?ID=2057)
+- [Scroll Esoterica](https://2e.aonprd.com/Feats.aspx?ID=3713)
+  - [Elaborate Scroll Esoterica](https://2e.aonprd.com/Feats.aspx?ID=3720)
+  - [Grand Scroll Esoterica](https://2e.aonprd.com/Feats.aspx?ID=3730)
+- [Scroll Adept](https://2e.aonprd.com/Feats.aspx?ID=5040)
 
 ### Divine Ally
 
--   [Blessed Armament](https://2e.aonprd.com/Classes.aspx?ID=4)
-    -   [The Tenets of Good](https://2e.aonprd.com/Tenets.aspx)
-    -   [The Tenets of Evil](https://2e.aonprd.com/Tenets.aspx)
-    -   [Radiant Blade Spirit](https://2e.aonprd.com/Feats.aspx?ID=240)
-    -   [Radiant Blade Master](https://2e.aonprd.com/Feats.aspx?ID=262)
-    -   The system's `Effect: Blessed Armament` isn't needed anymore
+- [Blessed Armament](https://2e.aonprd.com/Classes.aspx?ID=4)
+  - [The Tenets of Good](https://2e.aonprd.com/Tenets.aspx)
+  - [The Tenets of Evil](https://2e.aonprd.com/Tenets.aspx)
+  - [Radiant Blade Spirit](https://2e.aonprd.com/Feats.aspx?ID=240)
+  - [Radiant Blade Master](https://2e.aonprd.com/Feats.aspx?ID=262)
+  - The system's `Effect: Blessed Armament` isn't needed anymore
 
 ### Mind Smith Dedication
 
--   [Mind Smith](https://2e.aonprd.com/Archetypes.aspx?ID=194)
-    -   [Malleable Mental Forge](https://2e.aonprd.com/Feats.aspx?ID=3868)
-    -   [Metallic Envisionment](https://2e.aonprd.com/Feats.aspx?ID=3871)
-    -   [Runic Mind Smithing](https://2e.aonprd.com/Feats.aspx?ID=3870)
-    -   [Advanced Runic Mind-Smithing](https://2e.aonprd.com/Feats.aspx?ID=3872)
+- [Mind Smith](https://2e.aonprd.com/Archetypes.aspx?ID=194)
+  - [Malleable Mental Forge](https://2e.aonprd.com/Feats.aspx?ID=3868)
+  - [Metallic Envisionment](https://2e.aonprd.com/Feats.aspx?ID=3871)
+  - [Runic Mind Smithing](https://2e.aonprd.com/Feats.aspx?ID=3870)
+  - [Advanced Runic Mind-Smithing](https://2e.aonprd.com/Feats.aspx?ID=3872)
 
 ### Warshard Warrior Dedication
 
--   `Warshard Weapon`
--   `Warshard Rune`
--   `Transmute Weapon`
+- `Warshard Weapon`
+- `Warshard Rune`
+- `Transmute Weapon`
 
 ### Retraining
 
--   [Wandering Feats](https://2e.aonprd.com/Traits.aspx?ID=843)
+- [Wandering Feats](https://2e.aonprd.com/Traits.aspx?ID=843)
 
 ### Others
 
--   [Root Magic](https://2e.aonprd.com/Feats.aspx?ID=2147)
--   [Ceremonial Knife](https://2e.aonprd.com/Feats.aspx?ID=5001)
+- [Root Magic](https://2e.aonprd.com/Feats.aspx?ID=2147)
+- [Ceremonial Knife](https://2e.aonprd.com/Feats.aspx?ID=5001)
 
 ### Starfinder
 
--   [Core Memories](https://2e.aonsrd.com/classes/6-witchwarper/anchors/1-core-memories)
+- [Core Memories](https://2e.aonsrd.com/classes/6-witchwarper/anchors/1-core-memories)
 
 # Consume a Ration
 
@@ -118,11 +120,11 @@ If no `prepared` spell is expended during preparation, they will then be offered
 
 Select the apparition feats for the animist for the day (2~4 based on the character's level) ; It will automatically generate the focus and spontaneous spellcasting entries, populate them with their spells and setup the slots for each rank.
 
--   The `Heal` & `Harm` spells are added if you have the `Embodiment of the Balance` class feat
--   The `Avatar` spell is added if you have the `Supreme Incarnation` class feature
--   The `Animal Form` spell is added if you have the `Walk the Wilds` class feat
--   The `Aerial Form` spell is added if you have the `Wind Seeker` class feat
--   The `Monstrous Form` spell is added if you have the `Monstrous Inclinations` class feat
+- The `Heal` & `Harm` spells are added if you have the `Embodiment of the Balance` class feat
+- The `Avatar` spell is added if you have the `Supreme Incarnation` class feature
+- The `Animal Form` spell is added if you have the `Walk the Wilds` class feat
+- The `Aerial Form` spell is added if you have the `Wind Seeker` class feat
+- The `Monstrous Form` spell is added if you have the `Monstrous Inclinations` class feat
 
 > [!TIP]
 > You can "retrain" your primary apparition vessel spells using the `Exchange Primary Vessel` button added by the module.
