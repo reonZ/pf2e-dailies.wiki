@@ -2,7 +2,7 @@ The module exposes some functions that can be useful to third parties.
 
 ```js
 // retrieves the api object containing the different functions
-game.modules.get("pf2e-dailies")?.api;
+game.dailies?.api;
 ```
 
 ```js
