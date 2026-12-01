@@ -37,7 +37,7 @@ The module comes bundled with built-in dailies, some dailies may slightly alter 
 
 - [Trickster's Ace](https://2e.aonprd.com/Feats.aspx?ID=598)
 
-### Scrolls
+### Scrolls / Gems
 
 - [Basic Scroll Cache](https://2e.aonprd.com/Feats.aspx?ID=2054)
   - [Expert Scroll Cache](https://2e.aonprd.com/Feats.aspx?ID=2056)
@@ -46,6 +46,7 @@ The module comes bundled with built-in dailies, some dailies may slightly alter 
   - [Elaborate Scroll Esoterica](https://2e.aonprd.com/Feats.aspx?ID=3720)
   - [Grand Scroll Esoterica](https://2e.aonprd.com/Feats.aspx?ID=3730)
 - [Scroll Adept](https://2e.aonprd.com/Feats.aspx?ID=5040)
+- [Viper Firmware](https://2e.aonsrd.com/classes/8-technomancer/programming-languages/4-viper)
 
 ### Divine Ally
 
@@ -76,6 +77,7 @@ The module comes bundled with built-in dailies, some dailies may slightly alter 
 
 ### Others
 
+- [Boolded by the Dead](https://2e.aonprd.com/Backgrounds.aspx?ID=648)
 - [Root Magic](https://2e.aonprd.com/Feats.aspx?ID=2147)
 - [Ceremonial Knife](https://2e.aonprd.com/Feats.aspx?ID=5001)
 
@@ -97,7 +99,7 @@ Characters with an associated familiar will be asked to select its abilities dur
 > [!TIP]
 > You can change the number of familiar abilities that are expected to be selected if you want to customize your familiar with permanent abilities.
 
-# Prepare a Staff
+# Prepare a Staff / Prepare a Spell Server
 
 Staff spellcasting entries can be found in the `Activations` tab of the character sheet.
 
